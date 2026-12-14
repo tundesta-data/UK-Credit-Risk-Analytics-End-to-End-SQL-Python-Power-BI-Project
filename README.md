@@ -233,23 +233,28 @@ The Power BI report has 5 pages, a star schema and 50+ DAX measures, with synced
 
 **Executive Overview**
 
-<img width="700" alt="Executive Overview" src="images/01_executive_overview.png" />
+<img width="713" height="402" alt="Screenshot 2026-12-14 160249" src="https://github.com/user-attachments/assets/2a0f03ce-e7a6-47b6-9df9-a89d95c5249d" />
+
 
 **Portfolio Risk Drivers**
 
-<img width="700" alt="Portfolio Risk Drivers" src="images/02_portfolio_risk_drivers.png" />
+<img width="716" height="400" alt="Screenshot 2026-12-14 160425" src="https://github.com/user-attachments/assets/224413f8-e3e4-47eb-9bc9-0d24c532c778" />
+
 
 **Borrower Segmentation**
 
-<img width="700" alt="Borrower Segmentation" src="images/03_borrower_segmentation.png" />
+<img width="712" height="401" alt="Screenshot 2026-12-14 160533" src="https://github.com/user-attachments/assets/5741c9eb-8d93-4a04-872f-5850c138eed8" />
+
 
 **Repayment and Delinquency**
 
-<img width="700" alt="Repayment and Delinquency" src="images/04_repayment_and_delinquency.png" />
+<img width="714" height="402" alt="Screenshot 2026-12-14 160640" src="https://github.com/user-attachments/assets/7cb163cb-c5fe-465b-b037-357e09b1631d" />
+
 
 **Model Monitoring and Forecast**
 
-<img width="700" alt="Model Monitoring and Forecast" src="images/05_model_monitoring_and_forecast.png" />
+<img width="713" height="401" alt="Screenshot 2026-12-14 160738" src="https://github.com/user-attachments/assets/2128fef7-acbd-4b8b-b633-14d48310313d" />
+
 
 ---
 
