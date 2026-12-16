@@ -371,7 +371,7 @@ uk-credit-risk-analytics/
 | Resource | Link |
 |----------|------|
 | 💻 GitHub Repository | [View Code][(https://github.com/tundesta-data/UK-Credit-Risk-Analytics)](https://github.com/tundesta-data/UK-Credit-Risk-Analytics-End-to-End-SQL-Python-Power-BI-Project/blob/main/03_credit_risk_model.ipynb), https://github.com/tundesta-data/UK-Credit-Risk-Analytics-End-to-End-SQL-Python-Power-BI-Project/blob/main/04_predictions.ipynb|
-| 📊 Dashboard Screenshots | See the [images] https://github.com/tundesta-data/UK-Credit-Risk-Analytics-End-to-End-SQL-Python-Power-BI-Project/blob/main/Credit%20Risk%20Report%20PDF.pdf |
+| 📊 Dashboard Screenshots | See the [images] (https://github.com/tundesta-data/UK-Credit-Risk-Analytics-End-to-End-SQL-Python-Power-BI-Project/blob/main/Credit%20Risk%20Report%20PDF.pdf) |
 | 🔗 LinkedIn | (https://www.linkedin.com/in/tunde-adebayo-1651aa21b/) |
 
 *By Tunde Adebayo | Data Analyst*
